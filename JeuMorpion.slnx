@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="JeuMorpion/JeuMorpion.vcxproj" Id="d8db403f-89d1-4697-9bb5-51247374e31e" />
+</Solution>
